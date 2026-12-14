@@ -1,0 +1,9 @@
+# Reference recordings are personal voice data: never commit them.
+reference/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+__pycache__/
